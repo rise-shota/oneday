@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1デイ</title>
+<!-- 同じフォルダに icon.png を置く -->
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="1デイ">
+<style>
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+         background:#141b33; font-family:sans-serif; }
+  a { display:block; padding:18px 48px; background:#f0b429; color:#141b33;
+      border-radius:12px; font-size:1.2em; font-weight:bold; text-decoration:none; }
+</style>
+</head>
+<body>
+<script>
+  // ★ここをGASのWebアプリURL(/exec)に差し替える(下のaタグ内も同じURLに)
+  var APP = 'https://script.google.com/macros/s/AKfycbwW9aNhUN2kll5wnreWUqiKNhOgmiTo92XlT1ykalmxQ7pcHxR-GrQM7CYssrXSMSOZ/exec';
+  // ホーム画面のアイコンから起動した時だけ自動で1デイへ
+  // (Safariで普通に開いた時は飛ばん=ホーム画面追加の操作が邪魔されん)
+  if (navigator.standalone) location.replace(APP);
+</script>
+<a href="https://script.google.com/macros/s/XXXXXXXX/exec">🖋 1デイを開く</a>
+</body>
+</html>
